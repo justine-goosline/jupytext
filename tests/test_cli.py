@@ -2,7 +2,7 @@ import os
 from shutil import copyfile
 import pytest
 import nbrmd
-from nbrmd.cli import convert, cli
+from nbrmd.cli import convert_nbrmd as convert, cli_nbrmd as cli
 from .utils import list_all_notebooks, remove_outputs
 
 
@@ -12,6 +12,12 @@ from .utils import list_all_notebooks, remove_outputs
 def test_cli_single_file(nb_file):
     assert cli([nb_file]).notebooks == [nb_file]
 
+
+@pytest.mark.parametrize('nb_file',
+                         list_all_notebooks('.ipynb') +
+                         list_all_notebooks('.Rmd'))
+def test_cli_single_file(nb_file):
+    assert cli([nb_file]).notebooks == [nb_file]
 
 @pytest.mark.parametrize('nb_files', [list_all_notebooks('.ipynb') +
                                       list_all_notebooks('.Rmd')])
