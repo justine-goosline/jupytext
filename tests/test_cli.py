@@ -2,7 +2,7 @@ import os
 from shutil import copyfile
 import pytest
 import nbrmd
-from nbrmd.cli import convert, cli
+from nbrmd.cli import convert_nbrmd as convert, cli_nbrmd as cli
 from .utils import list_all_notebooks, remove_outputs
 
 
