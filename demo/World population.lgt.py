@@ -1,7 +1,7 @@
 # ---
 # jupyter:
-#   jupytext_format_version: '1.2'
-#   jupytext_formats: ipynb,py,md
+#   jupytext_format_version: '1.3'
+#   jupytext_formats: ipynb,pct.py:percent,lgt.py:light,spx.py:sphinx,md
 #   kernelspec:
 #     display_name: Python 3
 #     language: python
